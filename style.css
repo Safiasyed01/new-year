@@ -1,0 +1,97 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Rubik+Vinyl&display=swap');
+*:after,
+*:before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-transition: all 100ms ease-in;
+    transition: all 100ms ease-in;
+}
+body{
+    background-image: url(./pexels-minan1398-813269.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.wish{
+ font-family: "Rubik Vinyl", serif;
+ color: #B22222;
+ width: 100%;
+ font-size: 100px;
+ font-weight: bolder;
+ text-align: center;
+ margin-top: 29%;
+ opacity: 0;
+ animation: wish 2s ease-in-out 2s forwards ;
+ position: absolute;
+}
+@keyframes wish {
+    0% {
+        opacity: 0;
+        margin-top: 0;
+
+    }
+    
+    70%{
+        opacity: 1;
+        margin-top: 340px;
+    }
+    87%{
+        opacity: 1;
+        margin-top: 280px;
+    }
+    97%{
+        opacity: 1;
+        margin-top: 300px ;
+    }
+    100%{
+        opacity: 1;
+        margin-top: 340px;
+    }
+}
+.yr{ 
+    position: absolute;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    top: 170px;
+.y1 { color: #FFFF00; }
+.y2 { color:#FFFF00; } 
+.y3 { color:#FFFF00; } 
+ .y4 { color: #FFFF00;
+        position: absolute;
+        top: 0%;
+        animation: y4_animation 2s ease-in 2s forwards;
+} 
+ }
+ .yr span{
+    font-size: 190px;
+    font-weight: 700;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   text-align: center;  
+   letter-spacing: -39px;
+
+ }
+ @keyframes y4_animation {
+    0%{
+        top:0%;
+    }
+    100%{
+        top: -249%;
+    }
+ }
+ .new{
+    color: #FFFF00;
+    position: absolute;
+    right: -100px;
+    animation: new_animation 2s ease-in-out 2s forwards;
+ }
+ @keyframes new_animation {
+    0% {
+     right: -100px;
+    }
+    
+    100%{
+        right: 370px;
+    }
+ }
